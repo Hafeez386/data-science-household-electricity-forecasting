@@ -1,0 +1,6 @@
+/household_power_consumption.txt
+/eda_outputs/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
