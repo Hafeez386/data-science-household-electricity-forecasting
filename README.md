@@ -50,7 +50,7 @@ The script displays four visualizations and saves PNG copies in `eda_outputs/`.
 - Topic approved.
 - Dataset selected.
 - Exploratory Data Analysis completed.
-- Data quality assessment and report documentation in progress.
+- Data quality assessment and report documentation Completed.
 - Forecasting model not implemented yet.
 
 ## Author
