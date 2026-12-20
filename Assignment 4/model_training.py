@@ -1,9 +1,4 @@
-"""
-Train and evaluate candidate models for rolling one-hour-ahead forecasts.
 
-The test CSV is loaded only after training, validation-based model selection,
-and refitting the selected approach on safe training and validation rows.
-"""
 
 import json
 from pathlib import Path
