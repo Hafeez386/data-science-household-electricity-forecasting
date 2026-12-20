@@ -1,4 +1,4 @@
-# Household Electricity Forecasting
+# Household Electricity Forecasting Assignment 3
 
 ## Project Overview
 
