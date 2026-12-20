@@ -23,7 +23,8 @@ The current implementation includes data preparation, a persistence baseline, Li
 
 This project uses the **UCI Individual Household Electric Power Consumption** dataset.
 
-- Original dataset page: [UCI Machine Learning Repository](https://archive.ics.uci.edu/dataset/235/individual%2Bhousehold%2Belectric%2Bpower%2Bconsumption)
+- Original dataset page: Kaggle
+- (https://www.kaggle.com/datasets/uciml/electric-power-consumption-data-set?)
 - Local source file: `household_power_consumption.txt`
 - The dataset represents one household in France, with historical measurements from 2006 to 2010.
 - The source contains one-minute measurements and uses semicolons between columns.
