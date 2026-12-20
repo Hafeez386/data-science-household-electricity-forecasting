@@ -1,0 +1,2 @@
+selected_candidate,model_type,split,rows,MAE,RMSE,R2,mean_residual_actual_minus_predicted,median_absolute_error,maximum_absolute_error,underprediction_count,overprediction_count
+rf_leaf_5,Random Forest Regressor,test_final_evaluation,4789,0.3300832425108937,0.47375528977267695,0.5503986917622414,-0.04236780910288537,0.21456942624045605,3.730234908477884,1739,3050
