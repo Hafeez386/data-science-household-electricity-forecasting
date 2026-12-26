@@ -1,0 +1,7 @@
+metric,difference,fold_count,mean_paired_difference,fold_standard_deviation,ci95_lower,ci95_upper,interval_excludes_zero_in_forest_favor,interpretation
+MAE,selected_random_forest_minus_persistence,5,-0.0844945189451918,0.022371719663397682,-0.11227267782914,-0.056716360061243615,True,interval favors selected Random Forest
+RMSE,selected_random_forest_minus_persistence,5,-0.13931548398672328,0.02147517410205192,-0.16598043452439903,-0.1126505334490475,True,interval favors selected Random Forest
+R2,selected_random_forest_minus_persistence,5,0.2273711962960469,0.049800686882368904,0.16553547630839088,0.28920691628370293,True,interval favors selected Random Forest
+MAE,selected_random_forest_minus_linear_regression,5,-0.04617265499598121,0.0058825228196807185,-0.053476771799790865,-0.03886853819217155,True,interval favors selected Random Forest
+RMSE,selected_random_forest_minus_linear_regression,5,-0.04546568011023021,0.006696588186316938,-0.05378059257197661,-0.03715076764848381,True,interval favors selected Random Forest
+R2,selected_random_forest_minus_linear_regression,5,0.06801581630115978,0.011599987480146267,0.05361252946744774,0.08241910313487183,True,interval favors selected Random Forest

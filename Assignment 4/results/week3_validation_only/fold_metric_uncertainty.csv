@@ -1,0 +1,10 @@
+model,metric,fold_count,fold_mean,fold_standard_deviation,ci95_lower,ci95_upper,interval_type
+persistence,MAE,5,0.46043887219220603,0.028569978319309238,0.42496455868365757,0.4959131857007545,two-sided t interval across 5 chronological folds
+linear_regression,MAE,5,0.4221170082429954,0.031927075884614915,0.3824743075491494,0.46175970893684143,two-sided t interval across 5 chronological folds
+selected_random_forest,MAE,5,0.3759443532470142,0.029065725614514322,0.33985448816980274,0.41203421832422565,two-sided t interval across 5 chronological folds
+persistence,RMSE,5,0.6875751928541873,0.03591634395160172,0.6429791616223799,0.7321712240859948,two-sided t interval across 5 chronological folds
+linear_regression,RMSE,5,0.5937253889776943,0.04108128969532174,0.5427162305632339,0.6447345473921547,two-sided t interval across 5 chronological folds
+selected_random_forest,RMSE,5,0.5482597088674642,0.04224531079637859,0.49580522735867205,0.6007141903762564,two-sided t interval across 5 chronological folds
+persistence,R2,5,0.3807904458001283,0.06223550872746883,0.30351485520333393,0.4580660363969226,two-sided t interval across 5 chronological folds
+linear_regression,R2,5,0.5401458257950156,0.0298032718883812,0.5031401760625343,0.5771514755274969,two-sided t interval across 5 chronological folds
+selected_random_forest,R2,5,0.6081616420961753,0.02618930112957184,0.5756433297454687,0.6406799544468819,two-sided t interval across 5 chronological folds

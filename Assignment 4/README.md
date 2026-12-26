@@ -8,7 +8,7 @@
 
 This project prepares household electricity measurements recorded every minute, converts them to hourly data, and compares forecasting methods for hourly `Global_active_power`.
 
-The current implementation includes data preparation, a persistence baseline, Linear Regression, Random Forest model comparison, validation-based selection, and a final test evaluation. Peak-load pattern analysis is part of the project goal, but a peak threshold and peak-specific analysis have not yet been implemented.
+The current implementation includes data preparation, a persistence baseline, Linear Regression, Random Forest model comparison, validation-based selection, and a final test evaluation. Week 3 adds chronological walk-forward validation and peak-load analysis using validation data only. The peak threshold is calculated from training data and frozen before validation evaluation; the existing final-test artifacts remain separate and are not used by the Week 3 evaluation.
 
 ## 3. Project Objectives
 
@@ -17,7 +17,7 @@ The current implementation includes data preparation, a persistence baseline, Li
 - Create calendar features and past-consumption lag features.
 - Compare Persistence, Linear Regression, and Random Forest using chronological data splits.
 - Select model settings using validation results and reserve the test split for final evaluation.
-- Plan a later analysis of high-consumption hours without claiming peak-analysis results that have not been produced.
+- Analyze high-consumption hours using a training-only 95th-percentile threshold and validation data, without using the final test split for new analysis.
 
 ## 4. Dataset Information
 
@@ -60,6 +60,9 @@ Assignment 4/
 ├── candidate_models.md
 ├── data_preparation_review.txt
 ├── task5_tradeoffs_risks.md
+├── reproducibility/
+│   ├── README.md
+│   └── generate_synthetic_sample.py
 ├── results/
 │   ├── actual_vs_predicted_test.png
 │   ├── actual_vs_predicted_validation.png
@@ -75,7 +78,10 @@ Assignment 4/
 │   ├── training_validation_error_summary.csv
 │   ├── training_validation_residuals.csv
 │   ├── validation_model_comparison.csv
-│   └── validation_predictions.csv
+│   ├── validation_predictions.csv
+│   ├── week3_validation_only/
+│   ├── week3_tradeoff_resolution/
+│   └── week3_impact_assessment/
 └── __pycache__/  (generated Python cache)
 ```
 
@@ -172,7 +178,14 @@ The `results/` folder contains:
 - `residuals_validation.png` and `residuals_test.png` — residual distributions.
 - `selected_model.joblib` and `selected_model.json` — saved model artifact and selection metadata.
 
-Peak-load summaries or peak-specific plots are not currently present.
+Week 3 outputs are kept separately:
+
+- `results/week3_validation_only/` — walk-forward script, evaluation report, fold and pooled metrics, uncertainty and paired-difference tables, and fold plot. The detailed walk-forward predictions are generated locally for the peak analysis and are not part of the committed summary outputs.
+- `results/week3_tradeoff_resolution/` — documented technical and stakeholder trade-offs.
+- `results/week3_impact_assessment/` — peak-analysis script, frozen training threshold, validation event metrics, hourly/weekday summaries, plots, and impact report.
+- `reproducibility/` — instructions and a synthetic-only data generator. The generated synthetic sample and run outputs are not committed.
+
+The Week 3 peak results use the aligned validation predictions only; they do not evaluate the final test split.
 
 ## 15. Project Limitations
 
@@ -180,7 +193,7 @@ Peak-load summaries or peak-specific plots are not currently present.
 - Forward filling can repeat old values and may smooth real changes. Long unresolved gaps are removed.
 - Missing hours can make row-based lags differ from exact elapsed-hour lags. The model script excludes rows that fail timestamp verification, reducing the evaluation sample.
 - The reported evaluation is rolling one-hour-ahead, not multi-hour or multi-day forecasting.
-- No peak threshold has been finalized and peak-load analysis has not yet been run.
+- Peak events are defined using a frozen 95th-percentile threshold calculated from training data only, and the Week 3 peak analysis evaluates validation data only. The results describe this single-household dataset and do not establish a general peak-use pattern.
 - Reported scores describe the verified samples from this dataset; they do not guarantee future performance.
 
 ## 16. Reproducibility Instructions
@@ -193,6 +206,8 @@ Peak-load summaries or peak-specific plots are not currently present.
 6. Review saved tables and plots in `results/`.
 
 The requirements file uses version ranges rather than exact package pins. Small differences in library versions or computing environments may affect exact reproducibility.
+
+For the synthetic-only reproducibility demonstration, follow [the Week 3 instructions](./reproducibility/README.md). The generator recreates the sample locally; synthetic metrics are illustrative and are not real-world forecasting performance.
 
 ## 17. References
 

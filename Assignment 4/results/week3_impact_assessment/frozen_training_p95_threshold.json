@@ -1,0 +1,12 @@
+{
+  "threshold_kw": 2.924499999999999,
+  "percentile": 95,
+  "method": "numpy.quantile(method='linear')",
+  "peak_rule": "Global_active_power >= threshold",
+  "source_file": "train_data.csv",
+  "training_rows_used": 23915,
+  "training_start": "2006-12-23T17:00:00",
+  "training_end": "2009-09-17T20:00:00",
+  "validation_data_read": false,
+  "final_test_data_read": false
+}

@@ -4,3 +4,10 @@ __pycache__/
 
 # Local virtual environment
 .venv/
+
+# Local source data and generated Week 3 artifacts
+/household_power_consumption.txt
+/samples/household_power_synthetic_sample.txt
+/sample_runs/
+/results/week3_synthetic_run/
+/results/week3_validation_only/walk_forward_predictions.csv
