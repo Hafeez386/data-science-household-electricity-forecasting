@@ -269,8 +269,8 @@ existing frozen threshold. The evaluation reads only the frozen threshold
 and Task 2's out-of-fold validation predictions and fold boundaries.
 
 ```powershell
-python results\week3_impact_assessment\run_peak_load_analysis.py freeze-threshold
-python results\week3_impact_assessment\run_peak_load_analysis.py evaluate-validation
+python "..\CCP Final Submission\results\week3_impact_assessment\run_peak_load_analysis.py" freeze-threshold
+python "..\CCP Final Submission\results\week3_impact_assessment\run_peak_load_analysis.py" evaluate-validation
 ```
 
 The synthetic reproducibility sample is not used by either command and is

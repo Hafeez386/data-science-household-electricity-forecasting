@@ -8,17 +8,19 @@ import pandas as pd
 from sklearn.metrics import f1_score, precision_score, recall_score
 
 
-PROJECT_FOLDER = Path(__file__).resolve().parents[2]
+REPOSITORY_ROOT = Path(__file__).resolve().parents[3]
+PROJECT_FOLDER = REPOSITORY_ROOT / "Assignment 4"
+SUBMISSION_FOLDER = Path(__file__).resolve().parents[2]
 OUTPUT_FOLDER = Path(__file__).resolve().parent
 TRAIN_FILE = PROJECT_FOLDER / "train_data.csv"
 VALIDATION_PREDICTIONS_FILE = (
-    PROJECT_FOLDER
+    SUBMISSION_FOLDER
     / "results"
     / "week3_validation_only"
     / "walk_forward_predictions.csv"
 )
 WALK_FORWARD_FOLDS_FILE = (
-    PROJECT_FOLDER
+    SUBMISSION_FOLDER
     / "results"
     / "week3_validation_only"
     / "walk_forward_fold_metrics.csv"

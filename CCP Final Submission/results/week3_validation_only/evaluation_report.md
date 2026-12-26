@@ -9,8 +9,9 @@ model.
 
 The five folds cover the existing validation period from 2009-09-17 21:00
 through 2010-04-20 20:00. All new scripts, tables, predictions, and plots are
-in `results/week3_validation_only/`. The selected Random Forest settings were
-read from the saved metadata and held fixed; this task did not tune the model.
+in `CCP Final Submission/results/week3_validation_only/`. The selected Random
+Forest settings were read from the saved metadata and held fixed; this task
+did not tune the model.
 
 ## Method
 
@@ -136,7 +137,7 @@ incomplete.
 Run from the Assignment 4 directory:
 
 ```powershell
-python results\week3_validation_only\run_walk_forward_validation.py
+python "..\CCP Final Submission\results\week3_validation_only\run_walk_forward_validation.py"
 ```
 
 The script reads only the training split, validation split, and selected

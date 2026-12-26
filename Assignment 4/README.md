@@ -60,9 +60,6 @@ Assignment 4/
 ├── candidate_models.md
 ├── data_preparation_review.txt
 ├── task5_tradeoffs_risks.md
-├── reproducibility/
-│   ├── README.md
-│   └── generate_synthetic_sample.py
 ├── results/
 │   ├── actual_vs_predicted_test.png
 │   ├── actual_vs_predicted_validation.png
@@ -78,10 +75,7 @@ Assignment 4/
 │   ├── training_validation_error_summary.csv
 │   ├── training_validation_residuals.csv
 │   ├── validation_model_comparison.csv
-│   ├── validation_predictions.csv
-│   ├── week3_validation_only/
-│   ├── week3_tradeoff_resolution/
-│   └── week3_impact_assessment/
+│   └── validation_predictions.csv
 └── __pycache__/  (generated Python cache)
 ```
 
@@ -178,12 +172,13 @@ The `results/` folder contains:
 - `residuals_validation.png` and `residuals_test.png` — residual distributions.
 - `selected_model.joblib` and `selected_model.json` — saved model artifact and selection metadata.
 
-Week 3 outputs are kept separately:
+Week 3 submission materials are kept in the sibling
+[CCP Final Submission folder](<../CCP Final Submission/>):
 
-- `results/week3_validation_only/` — walk-forward script, evaluation report, fold and pooled metrics, uncertainty and paired-difference tables, and fold plot. The detailed walk-forward predictions are generated locally for the peak analysis and are not part of the committed summary outputs.
-- `results/week3_tradeoff_resolution/` — documented technical and stakeholder trade-offs.
-- `results/week3_impact_assessment/` — peak-analysis script, frozen training threshold, validation event metrics, hourly/weekday summaries, plots, and impact report.
-- `reproducibility/` — instructions and a synthetic-only data generator. The generated synthetic sample and run outputs are not committed.
+- [Walk-forward validation](<../CCP Final Submission/results/week3_validation_only/>) — script, report, fold and pooled metrics, uncertainty and paired-difference tables, and fold plot. Detailed predictions are generated locally for peak analysis and are not committed.
+- [Trade-off resolution](<../CCP Final Submission/results/week3_tradeoff_resolution/>) — technical and stakeholder trade-offs.
+- [Impact assessment](<../CCP Final Submission/results/week3_impact_assessment/>) — peak-analysis script, frozen training threshold, validation event metrics, hourly/weekday summaries, plots, and report.
+- [Synthetic reproducibility instructions](<../CCP Final Submission/reproducibility/README.md>) — instructions and generator. The synthetic sample and run outputs are not committed.
 
 The Week 3 peak results use the aligned validation predictions only; they do not evaluate the final test split.
 
@@ -207,7 +202,7 @@ The Week 3 peak results use the aligned validation predictions only; they do not
 
 The requirements file uses version ranges rather than exact package pins. Small differences in library versions or computing environments may affect exact reproducibility.
 
-For the synthetic-only reproducibility demonstration, follow [the Week 3 instructions](./reproducibility/README.md). The generator recreates the sample locally; synthetic metrics are illustrative and are not real-world forecasting performance.
+For the synthetic-only reproducibility demonstration, follow [the Week 3 instructions](<../CCP Final Submission/reproducibility/README.md>). The generator recreates the sample locally; synthetic metrics are illustrative and are not real-world forecasting performance.
 
 ## 17. References
 

@@ -10,7 +10,8 @@ from sklearn.linear_model import LinearRegression
 from sklearn.metrics import mean_absolute_error, mean_squared_error, r2_score
 
 
-PROJECT_FOLDER = Path(__file__).resolve().parents[2]
+REPOSITORY_ROOT = Path(__file__).resolve().parents[3]
+PROJECT_FOLDER = REPOSITORY_ROOT / "Assignment 4"
 OUTPUT_FOLDER = Path(__file__).resolve().parent
 TRAIN_FILE = PROJECT_FOLDER / "train_data.csv"
 VALIDATION_FILE = PROJECT_FOLDER / "validation_data.csv"

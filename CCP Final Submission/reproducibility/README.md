@@ -12,10 +12,10 @@ layout expected by `data_preparation.py`. It includes simple generated daily
 usage patterns and seeded random variation. The fixed default seed is `42`.
 The generated period and values are illustrative, not household observations.
 
-The generator is `reproducibility/generate_synthetic_sample.py`. Its schema is
-based on the column names in the UCI Individual Household Electric Power
-Consumption dataset description; no UCI rows or implementation code are
-included or adapted.
+The generator is in `CCP Final Submission/reproducibility/generate_synthetic_sample.py`.
+Its schema is based on the column names in the UCI Individual Household
+Electric Power Consumption dataset description; no UCI rows or implementation
+code are included or adapted.
 
 Reference for the source schema:
 
@@ -27,8 +27,8 @@ Reference for the source schema:
 Run these commands from the Assignment 4 directory:
 
 ```powershell
-python reproducibility\generate_synthetic_sample.py
-python data_preparation.py --input-file samples\household_power_synthetic_sample.txt --output-dir sample_runs\synthetic_data
+python "..\CCP Final Submission\reproducibility\generate_synthetic_sample.py"
+python data_preparation.py --input-file "..\CCP Final Submission\samples\household_power_synthetic_sample.txt" --output-dir sample_runs\synthetic_data
 python model_training.py --data-dir sample_runs\synthetic_data --results-dir results\week3_synthetic_run
 ```
 
